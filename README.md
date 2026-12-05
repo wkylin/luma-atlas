@@ -25,6 +25,10 @@ pnpm preview   # 预览已有构建产物，默认 http://localhost:8900
 
 该项目是单页应用，当前没有配置前端路由。`/` 及开发服务器支持的 `/sky` 等地址会加载同一页面；生产环境使用这些路径时，需要由静态服务器将不存在的页面路径回退到 `index.html`。`pnpm preview` 用于本地预览构建产物。
 
+## GitHub Pages 部署
+
+推送到 `main` 后，[GitHub Actions 工作流](.github/workflows/deploy.yml)会检查星图投影、构建并部署到 [GitHub Pages](https://wkylin.github.io/luma-atlas/)，也可以在 Actions 页面手动运行。仓库的 **Settings → Pages → Build and deployment → Source** 需要设为 **GitHub Actions**。构建使用 `/luma-atlas/` 作为资源路径，本地开发仍使用 `/`。
+
 ## 代码结构
 
 ```text
