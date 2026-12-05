@@ -263,7 +263,6 @@ function safeLabel(figure: ChartGroup, star: ChartStar): Label {
   let anchor = label.anchor, x = label.x + shift;
   if (anchor === 'start' && x + width > max) { anchor = 'end'; x = projected(figure, star).x - 12 * scale.value; }
   if (anchor === 'end' && x - width < min) { anchor = 'start'; x = projected(figure, star).x + 12 * scale.value; }
-  x = anchor === 'end' ? Math.max(min + width, Math.min(max, x)) : Math.max(min, Math.min(max - width, x));
   return { x: x - shift, y: label.y, anchor };
 }
 </script>

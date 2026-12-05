@@ -17,6 +17,7 @@ const active = shallowRef<{ group: number; star: number } | null>(null);
 const hovered = shallowRef<number | null>(null);
 const focusedGroup = computed(() => active.value?.group ?? hovered.value);
 const links = computed(() => createSkyWeave(groups.value, size.value.width, size.value.height));
+const lineFade = computed(() => preferStill.value || (props.scatterProgress ?? 0) <= 0 ? 1 : 0);
 const neighbors = computed(() => {
   const current = focusedGroup.value;
   return new Set(current === null ? [] : links.value.flatMap(link => link.from === current ? [link.to] : link.to === current ? [link.from] : []));
@@ -92,8 +93,8 @@ function x(star: ChartStar, index: number) { return projectedStars.value[index].
 function y(star: ChartStar, index: number) { return projectedStars.value[index].get(star.name)!.y - frames.value[index].top; }
 function starStyle(star: ChartStar, group: number, index: number) {
   const warm = ["K", "M", "G"].includes(star.spectralClass);
-  const scatter = preferStill.value ? 0 : (props.scatterProgress ?? 0);
-  return { "--scatter-x": `${((star.x - .5) * 380 * scatter).toFixed(1)}px`, "--scatter-y": `${((star.y - .4) * 310 * scatter).toFixed(1)}px`, left: `${x(star, group)}px`, top: `${y(star, group)}px`,
+  const scatter = preferStill.value ? 0 : Math.min(1, (props.scatterProgress ?? 0) * 1.4);
+  return { "--scatter-x": `${((star.x - .5) * 380 * scatter).toFixed(1)}px`, "--scatter-y": `${((star.y - .4) * 310 * scatter).toFixed(1)}px`, "--scatter-scale": (1 + scatter * .5).toFixed(2), left: `${x(star, group)}px`, top: `${y(star, group)}px`,
     "--star-colour": warm ? "#ffe0b0" : "#e0ecff", "--star-size": `${((star.magnitude < 1.8 ? 5 : 3) * (1 + starDepth(star.name) * .22)).toFixed(1)}px`,
     "--duration": `${(1.9 + ((group * 7 + index * 3) % 16) / 10).toFixed(1)}s`,
     "--delay": `${-((group * 11 + index * 7) % 27) / 10}s` };
@@ -186,14 +187,14 @@ onBeforeUnmount(() => { motionPreference?.removeEventListener("change", syncMoti
     @pointerdown="onPointerDown" @pointermove="onPointerMove" @pointerup="onPointerEnd" @pointercancel="onPointerEnd" @pointerleave="onPointerLeave">
     <span class="constellation-scene__sr" aria-live="polite">{{ selectionText }}</span>
     <div ref="field" class="constellation-scene__field">
-    <svg class="sky-weave" :viewBox="`0 0 ${size.width} ${size.height}`" aria-hidden="true">
+    <svg class="sky-weave" :style="{ opacity: lineFade }" :viewBox="`0 0 ${size.width} ${size.height}`" aria-hidden="true">
       <path v-for="(link, index) in links" :key="`${link.from}-${link.to}`" :d="link.path"
         class="sky-weave__link" :class="{ 'sky-weave__link--visible': revealed.has(link.from) || revealed.has(link.to), 'sky-weave__link--active': focusedGroup === link.from || focusedGroup === link.to }"
         :style="{ '--link-delay': `${-index * .5}s` }" />
     </svg>
     <div v-for="(group, gi) in groups" :key="group.englishName"  :data-index="gi"
       class="constellation" :class="{ 'constellation--visible': revealed.has(gi), 'constellation--active': focusedGroup === gi || props.selectedName === group.englishName, 'constellation--neighbor': neighbors.has(gi) }"
-      :style="{ ...frameStyle(gi), '--scatter-fade': 1 - (preferStill ? 0 : (props.scatterProgress ?? 0)) * .9 }" role="group" tabindex="0" :aria-label="`${group.name}，使用方向键选择恒星，按回车查看详情`" @keydown="onKeydown($event, gi)"
+      :style="{ ...frameStyle(gi), '--scatter-fade': 1 - (preferStill ? 0 : (props.scatterProgress ?? 0)), '--line-scatter-fade': lineFade }" role="group" tabindex="0" :aria-label="`${group.name}，使用方向键选择恒星，按回车查看详情`" @keydown="onKeydown($event, gi)"
       @pointerenter="hovered = gi" @pointerleave="hovered = null" @focusin="hovered = gi" @focusout="hovered = null">
       <div class="constellation__body" :style="groupMotion(gi)">
       <button class="constellation__name" type="button" :aria-label="`查看${group.name}详情`" @click.stop="emit('open', group.englishName)">{{ group.name }}</button>
@@ -233,13 +234,13 @@ onBeforeUnmount(() => { motionPreference?.removeEventListener("change", syncMoti
 .constellation__body { position: absolute; inset: 0; animation: constellation-drift var(--drift-time) ease-in-out var(--drift-delay) infinite; }
 .constellation:not(.constellation--visible) .constellation__body { animation-play-state: paused; }
 @keyframes constellation-drift { 0%,100% { transform: translate3d(0,0,0); } 50% { transform: translate3d(2px,-3px,0); } }
-.constellation__name { opacity: var(--scatter-fade, 1); transition: opacity 350ms ease, color 400ms; position: absolute; left: 50%; top: -20px; transform: translateX(-50%); color: rgba(234,207,147,.65); font: 10px system-ui, sans-serif; letter-spacing: .08em; white-space: nowrap; transition: color 400ms, opacity 350ms ease; background: rgba(5, 7, 15, .55); border: 0; padding: 6px 10px; border-radius: 20px; pointer-events: auto; cursor: pointer; }
+.constellation__name { opacity: var(--scatter-fade, 1); transition: opacity 120ms ease-out, color 400ms; position: absolute; left: 50%; top: -20px; transform: translateX(-50%); color: rgba(234,207,147,.65); font: 10px system-ui, sans-serif; letter-spacing: .08em; white-space: nowrap; background: rgba(5, 7, 15, .55); border: 0; padding: 6px 10px; border-radius: 20px; pointer-events: auto; cursor: pointer; }
 .constellation--active .constellation__name, .constellation--neighbor .constellation__name { color: #ffe6b6; }
-.constellation__lines { opacity: var(--scatter-fade, 1); transition: opacity 350ms ease; position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.constellation__lines { opacity: var(--line-scatter-fade, 1); transition: opacity 0ms; position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .constellation__lines line { stroke: rgba(201,172,112,.42); stroke-width: 1; transition: stroke 300ms; }
 .constellation--active .constellation__lines line { stroke: rgba(248,220,163,.95); }
 .constellation--neighbor .constellation__lines line { stroke: rgba(219,225,245,.75); }
-.constellation__star { position: absolute; width: 24px; height: 24px; padding: 0; border: 0; background: transparent; transform: translate(calc(-50% + var(--scatter-x, 0px)),calc(-50% + var(--scatter-y, 0px))); transition: transform 350ms cubic-bezier(.22,1,.36,1); pointer-events: auto; cursor: pointer; touch-action: pan-y; }
+.constellation__star { position: absolute; width: 24px; height: 24px; padding: 0; border: 0; background: transparent; transform: translate(calc(-50% + var(--scatter-x, 0px)),calc(-50% + var(--scatter-y, 0px))) scale(var(--scatter-scale, 1)); transition: transform 180ms cubic-bezier(.22,1,.36,1); pointer-events: auto; cursor: pointer; touch-action: pan-y; }
 .constellation__shine { position: absolute; width: var(--star-size); height: var(--star-size); left: 50%; top: 50%; border-radius: 50%; background: #fffdf6; color: var(--star-colour); box-shadow: 0 0 4px 2px currentColor, 0 0 13px 5px color-mix(in srgb,currentColor 40%,transparent); animation: star-pulse var(--duration) ease-in-out var(--delay) infinite; }
 .constellation--active .constellation__shine, .constellation--neighbor .constellation__shine { box-shadow: 0 0 6px 3px currentColor, 0 0 22px 7px color-mix(in srgb,currentColor 55%,transparent); }
 .constellation__shine::before, .constellation__shine::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); background: linear-gradient(90deg,transparent,currentColor,transparent); }
