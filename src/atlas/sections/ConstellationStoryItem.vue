@@ -43,6 +43,8 @@ const emit = defineEmits<{ 'select-star': [name: string] }>();
                       <p>{{ starInfo(star.name)?.description }}</p>
                       <p class="star-story__facts">视星等 {{ starInfo(star.name)?.magnitude }} · 光谱 {{
                         starInfo(star.name)?.spectral }}<br>{{ starInfo(star.name)?.coordinates }}（J2000）</p>
+                      <p v-if="starInfo(star.name)?.reviewNotice" class="star-story__hint">该星的{{
+                        starInfo(star.name)?.reviewNotice }}与参考星表存在差异，可能与变光或多星系统的分量有关，需进一步核实。</p>
                     </div>
                     <div class="star-story__content"><strong>{{ starInfo(selectedStar)?.title
                         }}</strong>
@@ -54,10 +56,11 @@ const emit = defineEmits<{ 'select-star': [name: string] }>();
                       <p class="star-story__facts">视星等 {{ starInfo(selectedStar)?.magnitude }} · 光谱 {{
                         starInfo(selectedStar)?.spectral }}<br>{{
                           starInfo(selectedStar)?.coordinates }}（J2000）</p>
+                      <p v-if="starInfo(selectedStar)?.reviewNotice" class="star-story__hint">该星的{{
+                        starInfo(selectedStar)?.reviewNotice }}与参考星表存在差异，可能与变光或多星系统的分量有关，需进一步核实。</p>
                     </div>
                   </div>
                   <p class="star-story__hint">视星等越小通常看起来越亮；数值和位置为图鉴所用近似数据。</p>
-                  <p v-if="starInfo(selectedStar)?.reviewNotice" class="star-story__hint">该星的{{ starInfo(selectedStar)?.reviewNotice }}与参考星表存在差异，可能与变光或多星系统的分量有关，需进一步核实。</p>
                 </div>
                 <div class="star-rows">
                   <div class="star-rows__head"><span>恒星</span><span>视星等</span><span>光谱</span></div><button
@@ -78,4 +81,5 @@ const emit = defineEmits<{ 'select-star': [name: string] }>();
 .star-traits span{border:1px solid;padding:4px 9px;border-radius:20px}
 .star-traits__variable{color:#f1b1a0;border-color:#db8b7955}
 .star-traits__multiple{color:#bad2e9;border-color:#8aafce55}
+.star-rows__head span:not(:first-child){text-align:right}
 </style>
