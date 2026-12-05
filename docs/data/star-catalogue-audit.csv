@@ -1,0 +1,455 @@
+project_name,match_method,hip,hyg_name,hyg_designation,project_ra_hours,project_dec_deg,hyg_ra_hours,hyg_dec_deg,separation_deg_approx,project_mag,hyg_mag,project_spectral_class,hyg_spectrum,review,identity_source
+Betelgeuse,name,27989,Betelgeuse,58Alp Ori,5.919,7.407,5.919529,7.407063,0.00787,0.5,0.45,M,M2Ib,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Rigel,name,24436,Rigel,19Bet Ori,5.242,-8.202,5.242298,-8.20164,0.00444,0.13,0.18,B,B8Ia,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Bellatrix,name,25336,Bellatrix,24Gam Ori,5.419,6.35,5.418851,6.349702,0.00224,1.64,1.64,B,B2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Mintaka,name,25930,Mintaka,34Del Ori,5.533,-0.299,5.533445,-0.299092,0.00668,2.23,2.25,O,O9.5II,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alnilam,name,26311,Alnilam,46Eps Ori,5.604,-1.202,5.603559,-1.20192,0.00661,1.69,1.69,B,B0Ia,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alnitak,name,26727,Alnitak,50Zet Ori,5.679,-1.943,5.679313,-1.942572,0.00471,1.77,1.74,O,O9.5Ib SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Saiph,name,27366,Saiph,53Kap Ori,5.796,-9.67,5.795941,-9.669605,0.00096,2.09,2.07,B,B0.5Iavar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Meissa,name,26207,Meissa,39Lam Ori,5.586,9.934,5.585633,9.934158,0.00542,3.39,3.39,O,O...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hatysa,name,26241,Hatysa,44Iot Ori,5.59,-5.91,5.590551,-5.909901,0.00822,2.77,2.75,O,O9III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ori.pi3,bayer,22449,Tabit,1Pi 3Ori,4.831,6.961,4.830669,6.961276,0.00494,3.19,3.19,F,F6V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ori.pi2,bayer,22509,,2Pi 2Ori,4.844,8.9,4.843534,8.900176,0.00691,4.36,4.35,A,A1Vn,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ori.pi4,bayer,22549,,3Pi 4Ori,4.853,5.605,4.853434,5.605104,0.00648,3.69,3.68,B,B2III SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ori.pi5,bayer,22797,,8Pi 5Ori,4.904,2.441,4.904193,2.440672,0.00291,3.72,3.71,B,B2III SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ori.pi1,bayer,22845,,7Pi 1Ori,4.915,10.151,4.914924,10.150833,0.00113,4.65,4.64,A,A0V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ori.pi6,bayer,23123,,10Pi 6Ori,4.976,1.714,4.975806,1.714016,0.00291,4.47,4.47,K,K2IIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ori.mu,bayer,28614,,61Mu  Ori,6.04,9.648,6.039722,9.647276,0.00417,4.12,4.12,A,Am...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ori.xi,bayer,29426,,70Xi  Ori,6.199,14.209,6.198999,14.208765,0.00024,4.48,4.45,B,B3IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ori.nu,bayer,29038,,67Nu  Ori,6.126,14.768,6.126201,14.768472,0.00295,4.42,4.42,B,B3IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ori.chi1,bayer,27913,,54Chi1Ori,5.906,20.276,5.906386,20.276174,0.00543,4.39,4.39,G,G0V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ori.chi2,bayer,28716,,62Chi2Ori,6.065,20.138,6.065329,20.138452,0.00466,4.63,4.64,B,B2Iavar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Aldebaran,name,21421,Aldebaran,87Alp Tau,4.599,16.509,4.598677,16.509301,0.00466,0.86,0.87,K,K5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Elnath,name,25428,Elnath,112Bet Tau,5.438,28.608,5.438198,28.60745,0.00266,1.65,1.65,B,B7III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tau.zeta,bayer,26451,Tianguan,123Zet Tau,5.627,21.143,5.627413,21.142549,0.0058,3.0,2.97,B,B4IIIp,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tau.gamma,bayer,20205,Prima Hyadum,54Gam Tau,4.33,15.628,4.329889,15.627642,0.00164,3.65,3.65,K,G8III,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tau.delta1,bayer,20455,Secunda Hyadum,61Del1Tau,4.382,17.542,4.382247,17.542514,0.00357,3.76,3.77,K,G8III,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ain,name,20889,Ain,74Eps Tau,4.477,19.18,4.476943,19.180431,0.00092,3.53,3.53,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tau.theta2,bayer,20894,Chamukuy,78The2Tau,4.478,15.871,4.477705,15.870883,0.00426,3.4,3.4,A,A7III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tau.lambda,bayer,18724,,35Lam Tau,4.011,12.49,4.011338,12.490347,0.00496,3.47,3.41,B,B3V + A,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tau.omicron,bayer,15900,,1Omi Tau,3.414,9.029,3.413554,9.02887,0.00661,3.6,3.61,G,G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tau.xi,bayer,16083,,2Xi  Tau,3.453,9.733,3.45282,9.73268,0.00268,3.74,3.73,B,B9Vn,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alcyone,name,17702,Alcyone,25Eta Tau,3.791,24.105,3.79141,24.105137,0.00562,2.87,2.85,B,B7III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Atlas,name,17847,Atlas,27    Tau,3.819,24.053,3.819373,24.053415,0.00513,3.62,3.62,B,B8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Electra,name,17499,Electra,17    Tau,3.748,24.113,3.747927,24.113339,0.00106,3.7,3.72,B,B6III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Maia,name,17573,Maia,20    Tau,3.764,24.368,3.763779,24.367748,0.00303,3.87,3.87,B,B8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Merope,name,17608,Merope,23    Tau,3.772,23.948,3.772104,23.948358,0.00147,4.18,4.14,B,B6IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Taygeta,name,17531,Taygeta,19    Tau,3.753,24.467,3.75347,24.467278,0.00642,4.3,4.3,B,B6V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Pleione,name,17851,Pleione,28    Tau,3.82,24.137,3.819782,24.136712,0.003,5.05,5.05,B,B7p,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Celaeno,name,17489,Celaeno,16    Tau,3.747,24.289,3.746726,24.28947,0.00378,5.45,5.45,B,B7IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Pollux,name,37826,Pollux,78Bet Gem,7.755,28.026,7.755277,28.026199,0.00367,1.14,1.16,K,K0IIIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Castor,name,36850,Castor,66Alp Gem,7.577,31.888,7.576634,31.888276,0.00467,1.58,1.58,A,A2Vm,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alhena,name,31681,Alhena,24Gam Gem,6.629,16.399,6.628528,16.399252,0.0068,1.93,1.93,A,A0IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tejat,name,30343,Tejat,13Mu  Gem,6.383,22.514,6.382673,22.513586,0.00455,2.88,2.87,M,M3IIIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Mebsuta,name,32246,Mebsuta,27Eps Gem,6.732,25.131,6.732202,25.131124,0.00275,2.98,3.06,G,A3mA6-A9,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Wasat,name,35550,Wasat,55Del Gem,7.335,21.982,7.335383,21.98232,0.00534,3.53,3.5,F,F0IV...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Propus,name,29655,Propus,7Eta Gem,6.248,22.507,6.247961,22.506799,0.00058,3.28,3.31,M,M3III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Mekbuda,name,34088,Mekbuda,43Zet Gem,7.068,20.57,7.068481,20.570297,0.00676,3.79,4.01,G,G3Ibv SB,magnitude_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alzirr,name,32362,Alzirr,31Xi  Gem,6.755,12.896,6.754824,12.895591,0.00261,3.35,3.35,F,F5IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Gem.kappa,bayer,37740,,77Kap Gem,7.741,24.398,7.740793,24.397993,0.00283,3.57,3.57,G,G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Gem.upsilon,bayer,36962,,69Ups Gem,7.599,26.896,7.598708,26.895741,0.00391,4.06,4.06,K,K5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Gem.tau,bayer,34693,,46Tau Gem,7.186,30.245,7.185659,30.245163,0.00442,4.41,4.41,K,K2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Gem.iota,bayer,36046,,60Iot Gem,7.429,27.798,7.428779,27.79808,0.00293,3.79,3.78,G,G9III+...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Gem.lambda,bayer,35350,,54Lam Gem,7.302,16.54,7.30155,16.540383,0.00648,3.58,3.58,A,A3V...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Gem.theta,bayer,33018,,34The Gem,6.88,33.961,6.879816,33.961254,0.0023,3.6,3.6,A,A3III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Capella,name,24608,Capella,13Alp Aur,5.278,45.998,5.27815,45.997991,0.00156,0.08,0.08,G,M1: comp,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Menkalinan,name,28360,Menkalinan,34Bet Aur,5.992,44.948,5.992149,44.947433,0.00168,1.9,1.9,A,A2V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Aur.theta,bayer,28380,Mahasim,37The Aur,5.995,37.213,5.995351,37.212585,0.00421,2.62,2.65,A,A0p Si,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hassaleh,name,23015,Hassaleh,3Iot Aur,4.95,33.166,4.949894,33.16609,0.00133,2.69,2.69,K,K3IIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Aur.eps,bayer,23416,Almaaz,7Eps Aur,5.033,43.823,5.032815,43.823308,0.00203,2.99,3.03,F,F0Ia,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Aur.eta,bayer,23767,Haedus,10Eta Aur,5.109,41.234,5.10858,41.234474,0.00476,3.17,3.18,B,B3V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sirius,name,32349,Sirius,9Alp CMa,6.752,-16.716,6.752481,-16.716116,0.00691,-1.46,-1.44,A,A0m...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Mirzam,name,30324,Mirzam,2Bet CMa,6.378,-17.956,6.378329,-17.955918,0.0047,1.98,1.98,B,B1II/III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Adhara,name,33579,Adhara,21Eps CMa,6.977,-28.972,6.977097,-28.972084,0.00128,1.5,1.5,B,B2II,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Wezen,name,34444,Wezen,25Del CMa,7.14,-26.393,7.139857,-26.3932,0.00193,1.83,1.83,F,F8Ia,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Aludra,name,35904,Aludra,31Eta CMa,7.402,-29.303,7.401584,-29.303104,0.00544,2.45,2.45,B,B5Ia,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Muliphein,name,34045,Muliphein,23Gam CMa,7.063,-15.633,7.062637,-15.633286,0.00525,4.12,4.11,B,B8II,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+CMa.omicron2,bayer,33977,,24Omi2CMa,7.051,-23.833,7.050409,-23.833291,0.00811,3.02,3.02,B,B3Ia,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+CMa.sigma,bayer,33856,Nganurganity,22Sig CMa,7.029,-27.934,7.028652,-27.93483,0.00469,3.47,3.49,M,K4III,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Furud,name,30122,Furud,1Zet CMa,6.339,-30.064,6.338553,-30.063367,0.00584,3.02,3.02,B,B2.5V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+CMa.iota,bayer,33347,,20Iot CMa,6.936,-17.054,6.935618,-17.054242,0.00548,4.37,4.36,B,B3Ib/II,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Procyon,name,37279,Procyon,10Alp CMi,7.655,5.225,7.655033,5.224993,0.00049,0.34,0.4,F,F5IV-V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Gomeisa,name,36188,Gomeisa,3Bet CMi,7.453,8.289,7.452512,8.289315,0.00725,2.89,2.89,B,B8Vvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Arneb,name,25985,Arneb,11Alp Lep,5.546,-17.822,5.545504,-17.822289,0.00709,2.58,2.58,F,F0Ib,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Nihal,name,25606,Nihal,9Bet Lep,5.471,-20.759,5.470756,-20.759441,0.00345,2.84,2.81,G,G5II,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lep.eps,bayer,23685,,2Eps Lep,5.091,-22.371,5.091018,-22.371032,0.00025,3.19,3.19,K,K4III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lep.mu,bayer,24305,,5Mu  Lep,5.215,-16.206,5.215528,-16.205468,0.00762,3.29,3.29,B,B9IV: HgMn,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lep.zeta,bayer,27288,,14Zet Lep,5.783,-14.822,5.782595,-14.82195,0.00587,3.55,3.55,A,A2Vann,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lep.gamma,bayer,27072,,13Gam Lep,5.741,-22.448,5.741057,-22.448382,0.00088,3.6,3.59,F,F7V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lep.delta,bayer,27654,,15Del Lep,5.855,-20.879,5.855357,-20.879089,0.005,3.81,3.76,K,G8III/IV,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lep.eta,bayer,28103,,16Eta Lep,5.94,-14.168,5.940082,-14.1677,0.00123,3.71,3.71,F,F1V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Phact,name,26634,Phact,Alp Col,5.661,-34.074,5.660817,-34.074108,0.00228,2.65,2.65,B,B7IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Wazn,name,27628,Wazn,Bet Col,5.849,-35.768,5.849329,-35.768309,0.00402,3.12,3.12,K,K1.5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Col.delta,bayer,30277,,Del Col,6.369,-33.436,6.368564,-33.4364,0.00547,3.85,3.85,G,G7II,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Col.eps,bayer,25859,,Eps Col,5.52,-35.471,5.520209,-35.470519,0.0026,3.87,3.86,K,K1II/III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Col.eta,bayer,28328,,Eta Col,5.986,-42.815,5.985778,-42.815135,0.00245,3.96,3.96,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cursa,name,23875,Cursa,67Bet Eri,5.131,-5.086,5.130829,-5.086446,0.00259,2.79,2.78,A,A3IIIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.omega,bayer,22701,,61Ome Eri,4.881,-5.453,4.881575,-5.452695,0.00859,4.36,4.36,A,A9IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.mu,bayer,22109,,57Mu  Eri,4.758,-3.255,4.758375,-3.254657,0.00563,4.0,4.01,B,B5IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.nu,bayer,21444,,48Nu  Eri,4.605,-3.352,4.605317,-3.352459,0.00477,3.93,3.93,B,B2III SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.omicron1,bayer,19587,Beid,38Omi1Eri,4.198,-6.838,4.197761,-6.837581,0.00358,4.04,4.04,F,F2II-III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Zaurak,name,18543,Zaurak,34Gam Eri,3.967,-13.509,3.967157,-13.508515,0.00234,2.95,2.97,M,M1IIIb Ca-1,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.pi,bayer,17593,,26Pi  Eri,3.769,-12.102,3.769037,-12.101589,0.00068,4.42,4.43,M,M1III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.delta,bayer,17378,Rana,23Del Eri,3.721,-9.763,3.720806,-9.763395,0.00289,3.54,3.52,K,K0IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.eps,bayer,16537,Ran,18Eps Eri,3.549,-9.458,3.548848,-9.458262,0.00226,3.73,3.72,K,K2V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Azha,name,13701,Azha,3Eta Eri,2.941,-8.898,2.940458,-8.898144,0.00803,3.89,3.89,K,K1III-IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.tau1,bayer,12843,,1Tau1Eri,2.752,-18.573,2.751715,-18.572563,0.00408,4.47,4.47,F,F5/F6V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.tau2,bayer,13288,Angetenar,2Tau2Eri,2.851,-21.004,2.850645,-21.004019,0.00497,4.75,4.76,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.tau3,bayer,14146,,11Tau3Eri,3.04,-23.624,3.039863,-23.624472,0.00194,4.08,4.08,A,A4V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.tau4,bayer,15474,,16Tau4Eri,3.325,-21.758,3.325278,-21.757864,0.00388,3.69,3.7,M,M3/M4III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.tau5,bayer,16611,,19Tau5Eri,3.563,-21.633,3.563132,-21.632883,0.00184,4.27,4.26,B,B9V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.tau6,bayer,17651,,27Tau6Eri,3.781,-23.25,3.780804,-23.249723,0.00272,4.23,4.22,F,F3/F5V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.tau8,bayer,18216,,33Tau8Eri,3.895,-24.612,3.895195,-24.61223,0.00267,4.65,4.64,B,B5V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.tau9,bayer,18673,,36Tau9Eri,3.999,-24.016,3.998745,-24.016215,0.0035,4.66,4.62,B,Ap Si,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.upsilon1,bayer,21248,,50Ups1Eri,4.558,-29.766,4.55849,-29.766492,0.0064,4.51,4.49,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Theemin,name,21393,Theemin,52Ups2Eri,4.593,-30.563,4.592512,-30.562341,0.00634,3.82,3.81,K,G8III,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.upsilon3,alias,20535,Beemim,43    Eri,4.401,-34.017,4.400613,-34.016846,0.00481,3.96,3.97,K,K4III,no_threshold_difference,https://www.astrocosas.com.ar/estrella/beemim/
+Eri.upsilon4,bayer,20042,,41Ups4Eri,4.298,-33.798,4.298237,-33.798348,0.00297,3.55,3.55,B,B9V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Acamar,name,13847,Acamar,The1Eri,2.971,-40.305,2.971023,-40.304672,0.00042,2.88,2.88,A,A4III+...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.iota,bayer,12486,,Iot Eri,2.678,-39.855,2.677781,-39.855375,0.00255,4.11,4.11,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.kappa,bayer,11407,,Kap Eri,2.45,-47.704,2.449755,-47.70384,0.00248,4.25,4.24,B,B5IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.phi,bayer,10602,,Phi Eri,2.275,-51.512,2.275154,-51.512165,0.00145,3.56,3.56,B,B8IV-V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Eri.chi,bayer,9007,,Chi Eri,1.933,-51.609,1.932564,-51.608896,0.00406,3.7,3.69,G,G5IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Achernar,name,7588,Achernar,Alp Eri,1.629,-57.237,1.628556,-57.236757,0.00361,0.46,0.45,B,B3Vp,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ankaa,name,2081,Ankaa,Alp Phe,0.438,-42.306,0.438056,-42.305981,0.00062,2.4,2.4,K,K0III...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Phe.beta,bayer,5165,,Bet Phe,1.101,-46.719,1.101407,-46.718414,0.00423,3.31,3.32,G,G8IIIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Phe.gamma,bayer,6867,,Gam Phe,1.473,-43.318,1.472759,-43.318234,0.00264,3.41,3.41,M,K5II-III,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Phe.delta,bayer,7083,,Del Phe,1.521,-49.073,1.520851,-49.072702,0.00149,3.95,3.93,K,K0III-IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Phe.eps,bayer,765,,Eps Phe,0.157,-45.748,0.156836,-45.747426,0.00181,3.88,3.88,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Phe.zeta,bayer,5348,Wurren,Zet Phe,1.14,-55.246,1.139742,-55.24576,0.00222,3.92,3.94,B,B6V + B0V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hyi.alpha,bayer,9236,,Alp Hyi,1.979,-61.57,1.979451,-61.569859,0.00322,2.86,2.86,F,F0V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hyi.beta,bayer,2021,,Bet Hyi,0.429,-77.254,0.427916,-77.254247,0.0036,2.8,2.82,G,G2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hyi.gamma,bayer,17678,,Gam Hyi,3.787,-74.239,3.787295,-74.238962,0.0012,3.24,3.26,M,M2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tuc.alpha,bayer,110130,,Alp Tuc,22.308,-60.26,22.308371,-60.259587,0.00279,2.86,2.87,K,K3III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tuc.gamma,bayer,114996,,Gam Tuc,23.29,-58.236,23.290498,-58.235734,0.00394,3.99,3.99,F,F1III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tuc.beta,alias,2484,,Bet1Tuc,0.526,-62.958,0.525725,-62.958218,0.00189,4.37,4.36,B,B9V,no_threshold_difference,https://en.wikipedia.org/wiki/Beta_Tucanae
+Tuc.zeta,bayer,1599,,Zet Tuc,0.334,-64.875,0.334142,-64.874791,0.00093,4.23,4.23,F,F9V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Dor.alpha,bayer,21281,,Alp Dor,4.567,-55.045,4.566598,-55.044975,0.00345,3.27,3.3,A,A0V:,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Dor.beta,bayer,26069,,Bet Dor,5.56,-62.49,5.560421,-62.489825,0.00292,3.76,3.76,F,F6Ia,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Dor.gamma,bayer,19893,,Gam Dor,4.267,-51.487,4.267097,-51.486648,0.00097,4.25,4.26,F,F4III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Dor.delta,bayer,27100,,Del Dor,5.746,-65.736,5.746223,-65.735526,0.00145,4.35,4.34,A,A7V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ret.alpha,bayer,19780,,Alp Ret,4.24,-62.474,4.240404,-62.473858,0.0028,3.33,3.33,G,G7III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ret.beta,bayer,17440,,Bet Ret,3.737,-64.807,3.736593,-64.806903,0.0026,3.84,3.84,K,K0IV SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ret.delta,bayer,18597,,Del Ret,3.979,-61.4,3.979095,-61.400185,0.00071,4.56,4.56,M,M2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ret.eps,bayer,19921,,Eps Ret,4.275,-59.302,4.274738,-59.302156,0.00201,4.44,4.44,K,K2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Pic.alpha,bayer,32607,,Alp Pic,6.803,-61.941,6.803194,-61.941391,0.00142,3.27,3.24,A,A7IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Pic.beta,bayer,27321,,Bet Pic,5.788,-51.066,5.788079,-51.066514,0.0009,3.86,3.85,A,A3V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Pic.gamma,bayer,27530,,Gam Pic,5.83,-56.167,5.830451,-56.166663,0.00378,4.5,4.5,K,K1III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hor.alpha,bayer,19747,,Alp Hor,4.233,-42.294,4.233363,-42.294368,0.00404,3.86,3.85,K,K1III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+For.alpha,bayer,14879,Dalim,Alp For,3.201,-28.987,3.201249,-28.987618,0.00333,3.87,3.8,F,F8V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+For.beta,bayer,13147,,Bet For,2.818,-32.406,2.818169,-32.405898,0.00214,4.46,4.45,G,G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Canopus,name,30438,Canopus,Alp Car,6.399,-52.696,6.399195,-52.69566,0.0018,-0.74,-0.62,F,F0Ib,magnitude_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Avior,name,41037,Avior,Eps Car,8.375,-59.51,8.375236,-59.509483,0.00187,1.86,1.86,K,K3III+B2V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Miaplacidus,name,45238,Miaplacidus,Bet Car,9.22,-69.717,9.220041,-69.717208,0.0003,1.67,1.67,A,A2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Aspidiske,name,45556,Aspidiske,Iot Car,9.285,-59.275,9.284838,-59.275229,0.00126,2.21,2.21,A,A8Ib,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Car.theta,bayer,52419,,The Car,10.716,-64.394,10.715949,-64.39445,0.00056,2.76,2.74,B,B0Vp,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Car.upsilon,bayer,48002,,Ups Car,9.785,-65.072,9.785036,-65.072007,0.00023,2.92,2.92,A,A9,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Car.omega,bayer,50099,,Ome Car,10.229,-70.038,10.228961,-70.037903,0.00022,3.29,3.29,B,B8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Car.p,alias,51576,,,10.533,-61.685,10.533743,-61.685332,0.0053,3.32,3.3,B,B4Vne,no_threshold_difference,https://news.sky-map.org/starview?locale=EN&object_id=439&object_name=HIP+51576&object_type=1
+Car.q,alias,50371,,,10.284,-61.332,10.28472,-61.332304,0.00519,3.39,3.39,K,K3II,no_threshold_difference,https://www.wikidata.org/wiki/Q973324
+Regor,alias,39953,,Gam2Vel,8.159,-47.337,8.158876,-47.336588,0.00133,1.83,1.75,O,WC8 + O9I,no_threshold_difference,https://simbad.u-strasbg.fr/simbad/sim-id?Ident=Gamma2+Velorum
+Alsephina,name,42913,Alsephina,Del Vel,8.745,-54.709,8.745059,-54.708821,0.00054,1.96,1.93,A,A1V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Suhail,name,44816,Suhail,Lam Vel,9.133,-43.433,9.133268,-43.432589,0.00295,2.21,2.23,K,K4Ib-II,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Markeb,name,45941,Markeb,Kap Vel,9.368,-55.011,9.368562,-55.010668,0.00485,2.47,2.47,B,B2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Vel.mu,bayer,52727,,Mu  Vel,10.779,-49.42,10.779488,-49.420255,0.00477,2.69,2.69,G,G5III SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Vel.N,alias,46701,,,9.519,-57.034,9.520371,-57.034377,0.0112,3.13,3.16,K,K5III,no_threshold_difference,https://server6.sky-map.org/starview?locale=EN&object_id=398&object_name=HIP+46701&object_type=1
+Vel.psi,bayer,46651,,Psi Vel,9.511,-40.467,9.511674,-40.466769,0.00769,3.6,3.6,F,F2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Vel.phi,bayer,48774,,Phi Vel,9.948,-54.568,9.947708,-54.56779,0.00255,3.54,3.52,B,B5Ib,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Vel.omicron,bayer,42536,,,8.67,-52.921,8.671554,-52.921887,0.01408,3.6,3.6,B,B3IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Naos,name,39429,Naos,Zet Pup,8.06,-40.003,8.059737,-40.003148,0.00303,2.21,2.21,O,O5IAf,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Pup.pi,bayer,35264,,Pi  Pup,7.286,-37.097,7.285711,-37.09747,0.00349,2.7,2.71,K,K3Ib,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tureis,name,39757,Tureis,15Rho Pup,8.126,-24.304,8.125737,-24.304324,0.00361,2.81,2.83,F,F2mF5IIp,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Pup.tau,bayer,32768,,Tau Pup,6.832,-50.615,6.832266,-50.61456,0.00257,2.94,2.94,K,K0III...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Pup.nu,bayer,31685,,Nu  Pup,6.629,-43.196,6.629353,-43.195934,0.00386,3.17,3.17,B,B8III SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Pup.xi,bayer,38170,Azmidi,7Xi  Pup,7.822,-24.86,7.821571,-24.859786,0.00584,3.34,3.34,G,G6Ia,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Pup.sigma,bayer,36377,,Sig Pup,7.487,-43.301,7.487179,-43.301432,0.002,3.25,3.25,K,K5III SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alphard,name,46390,Alphard,30Alp Hya,9.46,-8.659,9.45979,-8.658603,0.00314,1.98,1.99,K,K3III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hya.delta,bayer,42313,,4Del Hya,8.628,5.704,8.627602,5.703782,0.00594,4.16,4.14,A,A1Vnn,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hya.sigma,bayer,42402,Minchir,5Sig Hya,8.646,3.341,8.645955,3.341435,0.0008,4.45,4.45,K,K2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hya.eta,bayer,42799,,7Eta Hya,8.72,3.399,8.72041,3.398662,0.00615,4.3,4.3,B,B3V...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hya.eps,bayer,43109,Ashlesha,11Eps Hya,8.78,6.419,8.779587,6.418809,0.00616,3.38,3.38,G,G0III-IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hya.zeta,bayer,43813,,16Zet Hya,8.923,5.946,8.92323,5.945563,0.00346,3.11,3.11,G,G8III-IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hya.theta,bayer,45336,,22The Hya,9.239,2.314,9.239405,2.31428,0.00608,3.88,3.89,B,B9.5V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hya.iota,bayer,47431,Ukdah,35Iot Hya,9.664,-1.143,9.664267,-1.14281,0.00401,3.91,3.9,K,K3IIIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hya.upsilon1,bayer,48356,Zhang,39Ups1Hya,9.858,-14.847,9.85797,-14.846603,0.00059,4.12,4.11,G,G6/G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hya.lambda,bayer,49841,,41Lam Hya,10.176,-12.354,10.176467,-12.354083,0.00684,3.61,3.61,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hya.mu,bayer,51069,,42Mu  Hya,10.434,-16.836,10.434842,-16.83629,0.01209,3.81,3.83,K,K4III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hya.nu,bayer,52943,,Nu  Hya,10.827,-16.194,10.827079,-16.193648,0.00119,3.11,3.11,K,K0/K1III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hya.xi,bayer,56343,,Xi  Hya,11.55,-31.858,11.550038,-31.857625,0.00061,3.54,3.54,G,G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hya.gamma,bayer,64962,,46Gam Hya,13.315,-23.171,13.315359,-23.171512,0.00498,3.0,2.99,G,G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hya.pi,bayer,68895,,49Pi  Hya,14.106,-26.683,14.106193,-26.682361,0.00266,3.27,3.25,K,K2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alkes,name,53740,Alkes,7Alp Crt,10.996,-18.299,10.996244,-18.298783,0.00348,4.07,4.08,K,K1III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Crt.delta,bayer,55282,,12Del Crt,11.322,-14.779,11.322347,-14.778541,0.00505,3.56,3.56,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Crt.gamma,bayer,55705,,15Gam Crt,11.415,-17.684,11.414702,-17.68401,0.00426,4.06,4.06,A,A9V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Crt.beta,bayer,54682,,11Bet Crt,11.194,-22.826,11.194302,-22.825847,0.00418,4.48,4.46,A,A1V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Gienah,name,59803,Gienah,4Gam Crv,12.263,-17.542,12.263437,-17.541929,0.00625,2.59,2.58,B,B8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Kraz,name,61359,Kraz,9Bet Crv,12.573,-23.397,12.573121,-23.396759,0.00168,2.65,2.65,G,G5II,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Algorab,name,60965,Algorab,7Del Crv,12.498,-16.515,12.497739,-16.515432,0.00378,2.95,2.94,B,B9.5V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Crv.eps,bayer,59316,,2Eps Crv,12.169,-22.62,12.168746,-22.619766,0.00352,3.0,3.02,K,K2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alchiba,name,59199,Alchiba,1Alp Crv,12.14,-24.729,12.140225,-24.728875,0.00307,4.02,4.02,F,F0IV/V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tarf,name,40526,Tarf,17Bet Cnc,8.275,9.186,8.275256,9.185545,0.00382,3.52,3.53,K,K4III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cnc.delta,bayer,42911,Asellus Australis,47Del Cnc,8.745,18.154,8.74475,18.154309,0.00358,3.94,3.94,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cnc.gamma,bayer,42806,Asellus Borealis,43Gam Cnc,8.721,21.469,8.721431,21.468501,0.00604,4.66,4.66,A,A1IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Acubens,name,44066,Acubens,65Alp Cnc,8.975,11.858,8.974784,11.857701,0.00318,4.25,4.26,A,A5m,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Regulus,name,49669,Regulus,32Alp Leo,10.14,11.967,10.139532,11.967207,0.00687,1.35,1.36,B,B7V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Denebola,name,57632,Denebola,94Bet Leo,11.818,14.572,11.817663,14.57206,0.00489,2.14,2.14,A,A3Vvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Algieba,name,50583,Algieba,41Gam1Leo,10.333,19.842,10.332873,19.841489,0.00186,2.08,2.01,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Zosma,name,54872,Zosma,68Del Leo,11.235,20.524,11.235138,20.523717,0.00196,2.56,2.56,A,A4V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Chertan,name,54879,Chertan,70The Leo,11.237,15.43,11.237335,15.42957,0.00486,3.34,3.33,A,A2V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Leo.eta,bayer,49583,,30Eta Leo,10.122,16.763,10.122209,16.762664,0.00302,3.48,3.48,A,A0Ib,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Leo.eps,bayer,47908,Ras Elased Australis,17Eps Leo,9.764,23.774,9.764188,23.774255,0.00259,2.98,2.97,G,G0II,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Rasalas,name,48455,Rasalas,24Mu  Leo,9.879,26.007,9.879398,26.006951,0.00537,3.88,3.88,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Adhafera,name,50335,Adhafera,36Zet Leo,10.278,23.417,10.278171,23.417311,0.00237,3.44,3.43,F,F0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Spica,name,65474,Spica,67Alp Vir,13.42,-11.161,13.419883,-11.161322,0.00175,0.97,0.98,B,B1V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Porrima,name,61941,Porrima,29Gam Vir,12.694,-1.449,12.694345,-1.449375,0.00519,2.74,2.74,F,F0V+...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Vindemiatrix,name,63608,Vindemiatrix,47Eps Vir,13.036,10.959,13.036278,10.95915,0.0041,2.83,2.85,G,G8IIIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Minelauva,name,63090,Minelauva,43Del Vir,12.927,3.397,12.926725,3.39747,0.00414,3.38,3.39,M,M3III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Heze,name,66249,Heze,79Zet Vir,13.578,-0.596,13.57822,-0.59582,0.0033,3.37,3.38,A,A3V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Zavijava,name,57757,Zavijava,5Bet Vir,11.845,1.765,11.844922,1.764718,0.0012,3.61,3.59,F,F8V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Zaniah,name,60129,Zaniah,15Eta Vir,12.332,-0.667,12.331766,-0.666803,0.00352,3.89,3.89,A,A2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Vir.iota,bayer,69701,Syrma,99Iot Vir,14.267,-6.0,14.266908,-6.000547,0.00148,4.08,4.07,F,F7V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Vir.mu,bayer,71957,,107Mu  Vir,14.718,-5.658,14.717673,-5.658207,0.00489,3.88,3.87,F,F2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Vir.109,alias,72220,,109    Vir,14.77,1.893,14.770812,1.892885,0.01217,3.72,3.73,A,A0V,no_threshold_difference,https://simbad.u-strasbg.fr/simbad/sim-basic?Ident=109+Vir
+Arcturus,name,69673,Arcturus,16Alp Boo,14.261,19.182,14.26103,19.18241,0.00059,-0.05,-0.05,K,K2IIIp,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Izar,name,72105,Izar,36Eps Boo,14.75,27.074,14.749784,27.074222,0.00289,2.37,2.35,K,A0,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Muphrid,name,67927,Muphrid,8Eta Boo,13.911,18.398,13.911411,18.397717,0.00586,2.68,2.68,G,G0IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Seginus,name,71075,Seginus,27Gam Boo,14.535,38.308,14.534636,38.308253,0.00429,3.03,3.04,A,A7IIIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Boo.delta,bayer,74666,,49Del Boo,15.258,33.315,15.258376,33.314833,0.00472,3.47,3.46,G,G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Nekkar,name,73555,Nekkar,42Bet Boo,15.032,40.39,15.032436,40.390566,0.00501,3.5,3.49,G,G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Boo.rho,bayer,71053,,25Rho Boo,14.53,30.371,14.5305,30.371437,0.00649,3.58,3.57,K,K3III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Boo.zeta,bayer,71795,,30Zet Boo,14.686,13.728,14.68582,13.7283,0.00264,3.78,3.78,A,A3IVn,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alphecca,name,76267,Alphecca,5Alp CrB,15.578,26.715,15.578128,26.714693,0.00174,2.23,2.22,A,A0V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+CrB.beta,bayer,75695,Nusakan,3Bet CrB,15.464,29.106,15.463818,29.105703,0.0024,3.66,3.66,F,F0p,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+CrB.theta,bayer,76127,,4The CrB,15.549,31.359,15.548829,31.359133,0.00219,4.14,4.14,B,B6Vnn,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+CrB.gamma,bayer,76952,,8Gam CrB,15.712,26.296,15.712381,26.295637,0.00514,3.81,3.81,A,A1Vs,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+CrB.delta,bayer,77512,,10Del CrB,15.826,26.068,15.82657,26.068394,0.00769,4.59,4.59,G,G5III-IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+CrB.eps,bayer,78159,,13Eps CrB,15.96,26.878,15.959794,26.87788,0.00276,4.15,4.14,K,K3III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Her.zeta,bayer,81693,,40Zet Her,16.688,31.603,16.688113,31.602726,0.00147,2.81,2.81,G,F9IV,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Her.eta,bayer,81833,,44Eta Her,16.715,38.922,16.714933,38.922254,0.00082,3.48,3.48,G,G8III-IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Her.pi,bayer,84380,,67Pi  Her,17.251,36.809,17.250788,36.809162,0.00255,3.16,3.16,K,K3IIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Her.eps,bayer,83207,,58Eps Her,17.005,30.926,17.004827,30.926405,0.00226,3.92,3.92,A,A0V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Kornephoros,name,80816,Kornephoros,27Bet Her,16.504,21.49,16.503668,21.489613,0.00465,2.77,2.78,G,G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sarin,name,84379,Sarin,65Del Her,17.25,24.839,17.250531,24.839204,0.00723,3.14,3.12,A,A3IVv SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Rasalgethi,name,84345,Rasalgethi,64Alp1Her,17.244,14.39,17.244127,14.390333,0.00188,3.48,2.78,M,M5IIvar,magnitude_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Her.mu,bayer,86974,,86Mu  Her,17.774,27.72,17.774319,27.720676,0.00429,3.42,3.42,G,G5IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Dubhe,name,54061,Dubhe,50Alp UMa,11.062,61.751,11.062155,61.751033,0.0011,1.79,1.81,K,F7V comp,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Merak,name,53910,Merak,48Bet UMa,11.031,56.382,11.030677,56.382427,0.00272,2.37,2.34,A,A1V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Phecda,name,58001,Phecda,64Gam UMa,11.897,53.695,11.897168,53.69476,0.00151,2.44,2.41,A,A0V SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Megrez,name,59774,Megrez,69Del UMa,12.257,57.033,12.257086,57.032617,0.0008,3.31,3.32,A,A3Vvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alioth,name,62956,Alioth,77Eps UMa,12.9,55.96,12.900472,55.959821,0.00397,1.77,1.76,A,A0p,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Mizar,name,65378,Mizar,79Zet UMa,13.399,54.925,13.398747,54.925362,0.00221,2.27,2.23,A,A2V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alkaid,name,67301,Alkaid,85Eta UMa,13.792,49.313,13.792354,49.313265,0.00347,1.86,1.85,B,B3V SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+CorCaroli,name,63125,Cor Caroli,12Alp2CVn,12.934,38.318,12.933807,38.31838,0.0023,2.89,2.89,A,A0spe...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Unukalhai,name,77070,Unukalhai,24Alp Ser,15.738,6.426,15.737798,6.425627,0.00303,2.63,2.63,K,K2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Rasalhague,name,86032,Rasalhague,55Alp Oph,17.582,12.56,17.582241,12.560035,0.00353,2.07,2.08,A,A5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sabik,name,84012,Sabik,35Eta Oph,17.173,-15.725,17.172968,-15.72491,0.00047,2.43,2.43,A,A2.5Va,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Oph.zeta,bayer,81377,,13Zet Oph,16.619,-10.567,16.619316,-10.56709,0.00466,2.56,2.54,O,O9.5V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+YedPrior,name,79593,Yed Prior,1Del Oph,16.239,-3.694,16.239094,-3.694323,0.00144,2.74,2.73,M,M1III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cebalrai,name,86742,Cebalrai,60Bet Oph,17.724,4.567,17.724543,4.567303,0.00812,2.76,2.76,K,K2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Oph.kappa,bayer,83000,,27Kap Oph,16.961,9.375,16.961139,9.375033,0.00206,3.2,3.19,K,K2IIIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+YedPosterior,name,79882,Yed Posterior,2Eps Oph,16.305,-4.692,16.305358,-4.692511,0.00538,3.24,3.23,G,G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Oph.theta,bayer,84970,,42The Oph,17.367,-24.999,17.366827,-24.999545,0.00241,3.27,3.27,B,B2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Oph.nu,bayer,88048,,64Nu  Oph,17.984,-9.774,17.983775,-9.773632,0.00335,3.32,3.32,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Antares,name,80763,Antares,21Alp Sco,16.49,-26.432,16.490128,-26.432002,0.00172,1.06,1.06,M,M1Ib + B2.5V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Shaula,name,85927,Shaula,35Lam Sco,17.56,-37.104,17.560145,-37.103821,0.00174,1.62,1.62,B,B1.5IV+...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sargas,name,86228,Sargas,The Sco,17.622,-42.998,17.62198,-42.997824,0.00028,1.86,1.86,F,F1II,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Dschubba,name,78401,Dschubba,7Del Sco,16.006,-22.622,16.005557,-22.62171,0.00614,2.29,2.29,B,B0.2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Larawag,name,82396,Larawag,26Eps Sco,16.836,-34.293,16.83608,-34.293232,0.00102,2.29,2.29,K,K2IIIb,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sco.kappa,bayer,86670,,Kap Sco,17.708,-39.03,17.708132,-39.029983,0.00154,2.39,2.39,B,B1.5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Acrab,name,78820,Acrab,8Bet1Sco,16.091,-19.806,16.09062,-19.805453,0.00539,2.56,2.56,B,B0.5V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lesath,name,85696,Lesath,34Ups Sco,17.513,-37.296,17.512732,-37.295811,0.0032,2.69,2.7,B,B2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sco.tau,bayer,81266,Paikauhale,23Tau Sco,16.598,-28.216,16.598043,-28.216016,0.00057,2.82,2.82,B,B0V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Fang,name,78265,Fang,6Pi  Sco,15.981,-26.114,15.980865,-26.114105,0.00182,2.89,2.89,B,B1V + B2V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alniyat,name,80112,Alniyat,20Sig Sco,16.353,-25.593,16.353143,-25.592796,0.00195,2.9,2.9,B,B1III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sco.iota1,bayer,87073,,Iot1Sco,17.793,-40.127,17.793078,-40.126997,0.00089,2.99,2.99,F,F3Ia,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sco.mu1,bayer,82514,Xamidimura,Mu 1Sco,16.864,-38.048,16.864509,-38.04738,0.00604,3.0,3.0,B,B1.5IV + B,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sco.G,alias,87261,Fuyue,,17.831,-37.043,17.830965,-37.043304,0.00052,3.19,3.19,K,K0/K1III,no_threshold_difference,https://en.wikipedia.org/wiki/G_Scorpii
+Sco.eta,bayer,84143,,Eta Sco,17.203,-43.239,17.202552,-43.239189,0.0049,3.33,3.32,F,F3p,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sco.zeta2,bayer,82729,,Zet2Sco,16.91,-42.362,16.909731,-42.361313,0.00306,3.62,3.62,K,K4III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Zubeneschamali,name,74785,Zubeneschamali,27Bet Lib,15.283,-9.383,15.283449,-9.382917,0.00665,2.61,2.61,B,B8V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Zubenelgenubi,name,72622,Zubenelgenubi,9Alp2Lib,14.848,-16.042,14.847977,-16.041778,0.0004,2.75,2.75,A,A3IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lib.sigma,bayer,73714,Brachium,20Sig Lib,15.068,-25.282,15.067839,-25.281965,0.00218,3.29,3.25,M,M3/M4III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lib.gamma,bayer,76333,Zubenelhakrabi,38Gam Lib,15.592,-14.789,15.592105,-14.789537,0.00161,3.91,3.91,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lib.upsilon,bayer,76470,,39Ups Lib,15.617,-28.135,15.61707,-28.135079,0.00093,3.58,3.6,K,K3III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lib.tau,bayer,76600,,40Tau Lib,15.644,-29.778,15.64427,-29.777754,0.00352,3.66,3.66,B,B2.5V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lup.alpha,bayer,71860,,Alp Lup,14.699,-47.388,14.698823,-47.3882,0.00181,2.3,2.3,B,B1.5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lup.beta,bayer,73273,,Bet Lup,14.976,-43.134,14.975537,-43.13396,0.00507,2.68,2.68,B,B2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lup.gamma,bayer,76297,,Gam Lup,15.586,-41.167,15.585681,-41.166757,0.00361,2.78,2.8,B,B2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lup.delta,bayer,75141,,Del Lup,15.356,-40.648,15.356201,-40.647518,0.00234,3.22,3.22,B,B1.5IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lup.eps,bayer,75264,,Eps Lup,15.378,-44.689,15.378021,-44.689622,0.00066,3.37,3.37,B,B2IV-V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lup.zeta,bayer,74395,,Zet Lup,15.205,-52.099,15.20476,-52.099247,0.00223,3.41,3.41,G,G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lup.eta,bayer,78384,,Eta Lup,16.002,-38.397,16.002036,-38.396706,0.00052,3.41,3.42,B,B2.5IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lup.phi1,bayer,75177,,Phi1Lup,15.363,-36.261,15.36344,-36.261376,0.00534,3.56,3.57,K,K5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+RigilKentaurus,name,71683,Rigil Kentaurus,Alp1Cen,14.66,-60.835,14.660765,-60.833976,0.00569,-0.27,-0.01,G,G2V,magnitude_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hadar,name,68702,Hadar,Bet Cen,14.064,-60.373,14.063729,-60.373039,0.00201,0.61,0.61,B,B1III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Menkent,name,68933,Menkent,5The Cen,14.111,-36.37,14.111395,-36.369954,0.00477,2.06,2.06,K,K0IIIb,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Muhlifain,alias,61932,,Gam Cen,12.692,-48.96,12.691971,-48.959888,0.00031,2.17,2.2,A,A1IV,no_threshold_difference,https://www.wikidata.org/wiki/Q14226
+Cen.eps,bayer,66657,,Eps Cen,13.665,-53.466,13.664796,-53.466394,0.00186,2.3,2.29,B,B1III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cen.eta,bayer,71352,,Eta Cen,14.592,-42.158,14.591786,-42.157824,0.00239,2.31,2.33,B,B1Vn + A,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cen.zeta,bayer,68002,,Zet Cen,13.926,-47.288,13.925667,-47.288375,0.00341,2.55,2.55,B,B2.5IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cen.delta,bayer,59196,,Del Cen,12.139,-50.722,12.13931,-50.722425,0.00297,2.52,2.58,B,B2IVne,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cen.iota,bayer,65109,,Iot Cen,13.343,-36.712,13.343296,-36.712295,0.00357,2.75,2.75,A,A2V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cen.kappa,bayer,73334,,Kap Cen,14.986,-42.104,14.986025,-42.104194,0.00034,3.13,3.13,B,B2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cen.nu,bayer,67464,,Nu  Cen,13.825,-41.688,13.825078,-41.687709,0.00092,3.41,3.41,B,B2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cen.mu,bayer,67472,,Mu  Cen,13.827,-42.474,13.826943,-42.473732,0.00069,3.47,3.47,B,B2IV-Ve,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cen.lambda,bayer,56561,,Lam Cen,11.596,-63.02,11.596363,-63.019841,0.00248,3.13,3.11,B,B9II:,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cen.rho,bayer,59449,,Rho Cen,12.194,-52.369,12.194202,-52.36846,0.00193,3.96,3.97,B,B3V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cen.pi,bayer,55425,,Pi  Cen,11.35,-54.491,11.350117,-54.491019,0.00102,3.89,3.9,B,B5Vn,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Acrux,name,60718,Acrux,Alp1Cru,12.443,-63.099,12.443311,-63.099092,0.00211,0.77,0.77,B,B0.5IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Mimosa,name,62434,Mimosa,Bet Cru,12.795,-59.689,12.795359,-59.688764,0.00273,1.25,1.25,B,B0.5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Gacrux,name,61084,Gacrux,Gam Cru,12.519,-57.113,12.519429,-57.113212,0.0035,1.64,1.59,M,M4III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Imai,name,59747,Imai,Del Cru,12.252,-58.749,12.252427,-58.748928,0.00332,2.8,2.79,B,B2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cru.eps,bayer,60260,Ginan,Eps Cru,12.356,-60.401,12.356031,-60.401147,0.00027,3.59,3.59,K,K3/K4III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Atria,name,82273,Atria,Alp TrA,16.811,-69.028,16.811077,-69.027715,0.0005,1.91,1.91,K,K2IIb-IIIa,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+TrA.beta,bayer,77952,,Bet TrA,15.919,-63.43,15.919083,-63.430727,0.00092,2.83,2.83,F,F2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+TrA.gamma,bayer,74946,,Gam TrA,15.315,-68.679,15.315181,-68.679545,0.00113,2.87,2.87,A,A1V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ara.beta,bayer,85258,,Bet Ara,17.422,-55.53,17.421665,-55.529884,0.00285,2.84,2.84,K,K3Ib-II,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ara.alpha,bayer,85792,,Alp Ara,17.531,-49.876,17.530695,-49.876145,0.00295,2.95,2.84,B,B2Vne,magnitude_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ara.zeta,bayer,83081,,Zet Ara,16.977,-55.99,16.977006,-55.990141,0.00015,3.13,3.12,K,K5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ara.gamma,bayer,85267,,Gam Ara,17.423,-56.378,17.423239,-56.377727,0.002,3.34,3.31,B,B1Ib,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ara.delta,bayer,85727,,Del Ara,17.518,-60.684,17.518318,-60.683848,0.00234,3.62,3.6,B,B8V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ara.eta,bayer,82363,,Eta Ara,16.83,-59.041,16.82976,-59.041378,0.00189,3.76,3.77,K,K5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ara.eps1,bayer,83153,,Eps1Ara,16.993,-53.16,16.993069,-53.160438,0.00076,4.06,4.06,K,K4III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Peacock,name,100751,Peacock,Alp Pav,20.427,-56.735,20.427459,-56.73509,0.00378,1.94,1.94,B,B2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Pav.beta,bayer,102395,,Bet Pav,20.749,-66.203,20.749314,-66.203212,0.00191,3.42,3.42,A,A5IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Pav.delta,bayer,99240,,Del Pav,20.145,-66.182,20.145157,-66.182068,0.00095,3.55,3.55,G,G5IV-Vvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Pav.eta,bayer,86929,,Eta Pav,17.762,-64.724,17.762221,-64.723871,0.00142,3.62,3.61,K,K1III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+KausAustralis,name,90185,Kaus Australis,20Eps Sgr,18.403,-34.385,18.402868,-34.384616,0.00168,1.85,1.79,B,B9.5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Nunki,name,92855,Nunki,34Sig Sgr,18.921,-26.297,18.92109,-26.296722,0.00124,2.05,2.05,B,B2.5V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ascella,name,93506,Ascella,38Zet Sgr,19.044,-29.88,19.043532,-29.880105,0.00609,2.6,2.6,A,A3IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+KausMedia,name,89931,Kaus Media,19Del Sgr,18.35,-29.828,18.3499,-29.828103,0.00131,2.7,2.72,K,K3III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+KausBorealis,name,90496,Kaus Borealis,22Lam Sgr,18.466,-25.422,18.466179,-25.4217,0.00244,2.81,2.82,K,K1IIIb,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alnasl,name,88635,Alnasl,10Gam2Sgr,18.097,-30.424,18.096803,-30.424091,0.00255,2.99,2.98,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sgr.phi,bayer,92041,,27Phi Sgr,18.761,-26.991,18.76094,-26.990778,0.00083,3.17,3.17,B,B8.5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sgr.tau,bayer,93864,,40Tau Sgr,19.116,-27.671,19.11567,-27.670423,0.00442,3.32,3.32,K,K1/K2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sgr.eta,bayer,89642,,Eta Sgr,18.294,-36.761,18.293793,-36.761686,0.00258,3.11,3.1,M,M2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Albaldah,name,94141,Albaldah,41Pi  Sgr,19.163,-21.024,19.162731,-21.023615,0.00379,2.89,2.88,F,F2II/III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sgr.mu,bayer,89341,Polis,13Mu  Sgr,18.229,-21.059,18.229392,-21.058834,0.00549,3.86,3.84,B,B2III:,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+CrA.alpha,bayer,94114,Meridiana,Alp CrA,19.158,-37.904,19.157869,-37.904474,0.00162,4.1,4.11,A,A0/A1V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+CrA.beta,bayer,94160,,Bet CrA,19.167,-39.341,19.167154,-39.340796,0.0018,4.1,4.1,K,K0II/IIICN.,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+CrA.gamma,bayer,93825,,Gam CrA,19.107,-37.063,19.106971,-37.063437,0.00056,4.2,4.23,F,F7IV-V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+CrA.delta,bayer,94005,,Del CrA,19.139,-40.497,19.139156,-40.496703,0.0018,4.6,4.57,K,K1III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Vega,name,91262,Vega,3Alp Lyr,18.616,38.784,18.61564,38.783692,0.00422,0.03,0.03,A,A0Vvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sheliak,name,92420,Sheliak,10Bet Lyr,18.835,33.363,18.834665,33.362667,0.00421,3.52,3.52,B,A8:V comp SB,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sulafat,name,93194,Sulafat,14Gam Lyr,18.982,32.69,18.982395,32.689557,0.00501,3.25,3.25,B,B9III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lyr.zeta1,bayer,91971,,6Zet1Lyr,18.746,37.605,18.746209,37.605115,0.00249,4.36,4.34,A,Am,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lyr.delta2,bayer,92791,,12Del2Lyr,18.908,36.899,18.908412,36.898613,0.00496,4.3,4.22,M,M4IIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Lyr.eps,alias,91919,,4Eps1Lyr,18.739,39.67,18.738984,39.670123,0.00022,4.6,4.67,A,F1V,spectrum_difference_check_component,https://www.castfvg.it/stelle/multiple/lyr_epsilon_01.htm
+Deneb,name,102098,Deneb,50Alp Cyg,20.69,45.28,20.690532,45.280338,0.00563,1.25,1.25,A,A2Ia,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sadr,name,100453,Sadr,37Gam Cyg,20.37,40.257,20.370473,40.256679,0.00542,2.23,2.23,F,F8Ib,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Albireo,name,95947,Albireo,6Bet1Cyg,19.512,27.96,19.512023,27.959681,0.00044,3.08,3.05,K,K3II+...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Aljanah,name,102488,Aljanah,53Eps Cyg,20.77,33.97,20.770178,33.970256,0.00223,2.48,2.48,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Fawaris,name,97165,Fawaris,18Del Cyg,19.75,45.131,19.749574,45.13081,0.00451,2.87,2.86,B,B9.5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cyg.zeta,bayer,104732,,64Zet Cyg,21.216,30.227,21.215607,30.226916,0.00509,3.21,3.21,G,G8II SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cyg.eta,bayer,98110,,21Eta Cyg,19.938,35.083,19.938438,35.083424,0.00539,3.89,3.89,K,K0IIIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Altair,name,97649,Altair,53Alp Aql,19.846,8.868,19.846388,8.868322,0.00576,0.76,0.76,A,A7IV-V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tarazed,name,97278,Tarazed,50Gam Aql,19.771,10.613,19.770994,10.613261,0.00028,2.72,2.72,K,K3II,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alshain,name,98036,Alshain,60Bet Aql,19.922,6.407,19.921887,6.406763,0.0017,3.71,3.71,G,G8IVvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Okab,name,93747,Okab,17Zet Aql,19.09,13.863,19.090169,13.863478,0.00251,2.99,2.99,A,A0Vn,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Aql.lambda,bayer,93805,,16Lam Aql,19.104,-4.882,19.10415,-4.882554,0.00231,3.43,3.43,B,B9Vn,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Aql.delta,bayer,95501,,30Del Aql,19.425,3.115,19.424972,3.114775,0.00048,3.36,3.36,F,F0IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Aql.theta,bayer,99473,,65The Aql,20.188,-0.821,20.188413,-0.821461,0.00621,3.23,3.24,B,B9.5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Aql.eta,bayer,97804,,55Eta Aql,19.874,1.006,19.874547,1.005661,0.00821,3.87,3.87,F,F6Ibv SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sualocin,name,101958,Sualocin,9Alp Del,20.661,15.912,20.660635,15.912072,0.00527,3.77,3.77,B,B9V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Rotanev,name,101769,Rotanev,6Bet Del,20.626,14.595,20.625816,14.595087,0.00267,3.63,3.64,F,F5IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Del.gamma2,bayer,102532,,12Gam2Del,20.777,16.124,20.77764,16.124296,0.00923,4.27,4.27,K,K1IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Del.delta,bayer,102281,,11Del Del,20.724,15.075,20.724315,15.074581,0.00458,4.43,4.43,A,A7IIIp d Del,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Del.eps,bayer,101421,Aldulfin,2Eps Del,20.554,11.303,20.553547,11.303263,0.00667,4.03,4.03,B,B6III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sge.gamma,bayer,98337,,12Gam Sge,19.979,19.492,19.979285,19.492148,0.00403,3.47,3.51,K,K5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sge.delta,bayer,97365,,7Del Sge,19.79,18.534,19.789795,18.534286,0.00293,3.82,3.68,M,M2II + B6,magnitude_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sge.alpha,bayer,96757,Sham,5Alp Sge,19.668,18.014,19.668275,18.01389,0.00392,4.37,4.39,G,G0II,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sge.beta,bayer,96837,,6Bet Sge,19.684,17.476,19.68415,17.476041,0.00215,4.37,4.39,G,G8II,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+DenebAlgedi,name,107556,Deneb Algedi,49Del Cap,21.784,-16.127,21.784011,-16.127286,0.00033,2.85,2.85,A,A5mF2 (IV),no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Dabih,name,100345,Dabih,9Bet Cap,20.35,-14.781,20.350187,-14.781367,0.00274,3.05,3.05,F,A5:n,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Algedi,name,100064,Algedi,6Alp2Cap,20.3,-12.545,20.300904,-12.544852,0.01324,3.57,3.58,G,G6/G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Nashira,name,106985,Nashira,40Gam Cap,21.668,-16.662,21.668181,-16.662308,0.00262,3.69,3.69,F,A7III:mp...,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cap.zeta,bayer,105881,,34Zet Cap,21.444,-22.411,21.444452,-22.411332,0.00628,3.77,3.77,G,G4Ibp...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cap.theta,bayer,104139,,23The Cap,21.099,-17.233,21.099118,-17.232861,0.0017,4.07,4.08,A,A1V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cap.omega,bayer,102978,,18Ome Cap,20.864,-26.919,20.863692,-26.919133,0.00412,4.12,4.12,M,K4III,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cap.psi,bayer,102485,,16Psi Cap,20.768,-25.271,20.76826,-25.270898,0.00353,4.14,4.13,F,F5V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sadalsuud,name,106278,Sadalsuud,22Bet Aqr,21.526,-5.571,21.525982,-5.571172,0.00032,2.91,2.9,G,G0Ib,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sadalmelik,name,109074,Sadalmelik,34Alp Aqr,22.096,-0.32,22.096399,-0.319851,0.00599,2.94,2.95,G,G2Ib,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Skat,name,113136,Skat,76Del Aqr,22.911,-15.821,22.910837,-15.82082,0.00236,3.27,3.27,A,A3V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Aqr.zeta,alias,110960,,55Zet1Aqr,22.481,-0.02,22.480531,-0.019972,0.00704,3.65,3.65,F,F3III-IV,no_threshold_difference,https://simbad.cds.unistra.fr/simbad/sim-id?Ident=zeta+Aquarii
+Sadachbia,name,110395,Sadachbia,48Gam Aqr,22.361,-1.387,22.360938,-1.387331,0.00099,3.84,3.86,A,A0V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Aqr.eta,bayer,111497,,62Eta Aqr,22.589,-0.117,22.589272,-0.117498,0.00411,4.02,4.04,B,B9IV-Vn,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Aqr.lambda,bayer,112961,,73Lam Aqr,22.877,-7.58,22.87691,-7.579599,0.0014,3.73,3.73,M,M2IIIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Albali,name,102618,Albali,2Eps Aqr,20.795,-9.496,20.794598,-9.495776,0.00595,3.77,3.78,A,A1V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Fomalhaut,name,113368,Fomalhaut,24Alp PsA,22.961,-29.622,22.960838,-29.622236,0.00213,1.16,1.17,A,A3V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+PsA.eps,bayer,111954,,18Eps PsA,22.678,-27.044,22.677594,-27.043617,0.00544,4.17,4.18,B,B8V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+PsA.delta,bayer,113246,,23Del PsA,22.932,-32.54,22.932472,-32.539628,0.00598,4.2,4.2,G,G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+PsA.beta,bayer,111188,,17Bet PsA,22.525,-32.346,22.52509,-32.346073,0.00114,4.29,4.29,A,A1V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+PsA.gamma,bayer,112948,,22Gam PsA,22.875,-32.875,22.875427,-32.875504,0.0054,4.46,4.46,A,A0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+PsA.iota,bayer,107380,,9Iot PsA,21.749,-33.026,21.749113,-33.025781,0.00144,4.34,4.35,A,B9.5V,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alnair,name,109268,Alnair,Alp Gru,22.137,-46.961,22.137209,-46.960975,0.00214,1.74,1.73,B,B7IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tiaki,name,112122,Tiaki,Bet Gru,22.711,-46.885,22.711115,-46.884577,0.00125,2.07,2.07,M,M5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Gru.gamma,bayer,108085,Aldhanab,Gam Gru,21.899,-37.365,21.898808,-37.364852,0.00229,3.0,3.0,B,B8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Gru.eps,bayer,112623,,Eps Gru,22.809,-51.317,22.809239,-51.316864,0.00224,3.49,3.49,A,A3V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Gru.delta1,bayer,110997,,Del1Gru,22.488,-43.495,22.487825,-43.495565,0.00199,3.97,3.97,G,G6/G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Gru.zeta,bayer,113638,,Zet Gru,23.015,-52.754,23.014677,-52.754137,0.00294,4.12,4.11,G,G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Gru.iota,bayer,114421,,Iot Gru,23.173,-45.247,23.17264,-45.246711,0.00381,3.88,3.88,K,K0III SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Markab,name,113963,Markab,54Alp Peg,23.079,15.205,23.079348,15.205264,0.00504,2.48,2.49,A,B9.5III,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Scheat,name,113881,Scheat,53Bet Peg,23.063,28.083,23.062901,28.082789,0.00133,2.42,2.44,M,M2II-IIIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Algenib,name,1067,Algenib,88Gam Peg,0.22,15.184,0.220598,15.183596,0.00867,2.83,2.83,B,B2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Enif,name,107315,Enif,8Eps Peg,21.736,9.875,21.736433,9.875011,0.0064,2.39,2.38,K,K2Ibvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Matar,name,112158,Matar,44Eta Peg,22.717,30.221,22.716704,30.221245,0.00384,2.94,2.93,G,G2II-III..,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Homam,name,112029,Homam,42Zet Peg,22.691,10.831,22.691033,10.831364,0.00061,3.4,3.41,B,B8.5V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Biham,name,109427,Biham,26The Peg,22.17,6.198,22.169996,6.197865,0.00015,3.53,3.52,A,A2V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Peg.mu,bayer,112748,Sadalbari,48Mu  Peg,22.834,24.602,22.833385,24.601579,0.0084,3.48,3.51,K,M2III,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Peg.lambda,bayer,112440,,47Lam Peg,22.776,23.566,22.775521,23.565654,0.00659,3.95,3.97,G,G8II-III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alpheratz,name,677,Alpheratz,21Alp And,0.14,29.091,0.139791,29.090432,0.0028,2.06,2.07,B,B9p,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Mirach,name,5447,Mirach,43Bet And,1.162,35.621,1.162194,35.620558,0.00241,2.05,2.07,M,M0IIIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Almach,name,9640,Almach,57Gam1And,2.065,42.33,2.064984,42.329725,0.00033,2.1,2.1,K,B8V,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+And.delta,bayer,3092,,31Del And,0.656,30.861,0.655462,30.861024,0.00693,3.27,3.27,K,K3III...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+And.mu,bayer,4436,,37Mu  And,0.946,38.499,0.945885,38.499345,0.00139,3.86,3.86,A,A5V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+And.nu,bayer,3881,,35Nu  And,0.83,41.079,0.830234,41.078911,0.00265,4.53,4.53,B,B5V SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Alrescha,name,9487,Alrescha,113Alp Psc,2.034,2.764,2.034117,2.763759,0.00177,3.82,3.82,A,A2,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Psc.eta,bayer,7097,Alpherg,99Eta Psc,1.525,15.346,1.524725,15.345823,0.00398,3.62,3.62,G,G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Psc.gamma,bayer,114971,,6Gam Psc,23.286,3.282,23.286094,3.282289,0.00144,3.69,3.7,G,G7III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Psc.omega,bayer,118268,,28Ome Psc,23.989,6.863,23.988525,6.863321,0.00708,4.01,4.03,F,F4IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Psc.iota,bayer,116771,,17Iot Psc,23.666,5.626,23.665844,5.626292,0.00235,4.13,4.13,F,F7V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Psc.theta,bayer,115830,,10The Psc,23.466,6.379,23.466138,6.378992,0.00206,4.27,4.27,K,K1III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Psc.lambda,bayer,116928,,18Lam Psc,23.7,1.78,23.700779,1.780041,0.01168,4.49,4.49,A,A7V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Psc.kappa,bayer,115738,,8Kap Psc,23.449,1.256,23.448876,1.255608,0.0019,4.94,4.95,A,A0p,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Psc.eps,bayer,4906,,71Eps Psc,1.049,7.89,1.049058,7.890135,0.00087,4.28,4.27,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Psc.delta,bayer,3786,,63Del Psc,0.811,7.585,0.811373,7.585079,0.00555,4.43,4.44,K,K5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Psc.omicron,bayer,8198,Torcular,110Omi Psc,1.757,9.158,1.756564,9.157736,0.00646,4.26,4.26,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Psc.nu,bayer,7884,,106Nu  Psc,1.691,5.488,1.690526,5.487613,0.00709,4.44,4.45,K,K3III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Hamal,name,9884,Hamal,13Alp Ari,2.12,23.463,2.119555,23.462423,0.00615,2.01,2.01,K,K2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Sheratan,name,8903,Sheratan,6Bet Ari,1.911,20.808,1.910668,20.808035,0.00466,2.64,2.64,A,A5V...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Mesarthim,name,8832,Mesarthim,5Gam2Ari,1.892,19.294,1.89217,19.293852,0.00241,3.88,3.88,A,A1p Si,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Ari.41,alias,13209,Bharani,41    Ari,2.833,27.261,2.833063,27.260507,0.00097,3.61,3.61,B,B8Vn,no_threshold_difference,https://simbad.u-strasbg.fr/simbad/sim-basic?Ident=41+Arietis
+Tri.beta,bayer,10064,,4Bet Tri,2.159,34.987,2.159058,34.987297,0.00077,3.0,3.0,A,A5III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tri.alpha,bayer,8796,Mothallah,2Alp Tri,1.885,29.579,1.884696,29.578829,0.00397,3.42,3.42,F,F6IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Tri.gamma,bayer,10670,,9Gam Tri,2.289,33.847,2.288573,33.847194,0.00532,4.01,4.03,A,A1Vnn,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Diphda,name,3419,Diphda,16Bet Cet,0.726,-17.987,0.72649,-17.986605,0.007,2.04,2.04,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Menkar,name,14135,Menkar,92Alp Cet,3.038,4.09,3.037992,4.089734,0.00029,2.54,2.54,M,M2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cet.eta,bayer,5364,,31Eta Cet,1.143,-10.182,1.143164,-10.182264,0.00244,3.45,3.46,K,K2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Kaffaljidhma,name,12706,Kaffaljidhma,86Gam Cet,2.722,3.236,2.721678,3.235818,0.00483,3.47,3.47,A,A3V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cet.tau,bayer,8102,,52Tau Cet,1.734,-15.937,1.734479,-15.93748,0.00693,3.5,3.49,G,G8V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cet.iota,bayer,1562,,8Iot Cet,0.324,-8.824,0.323799,-8.823921,0.00298,3.56,3.56,K,K2III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cet.theta,bayer,6537,,45The Cet,1.4,-8.183,1.40039,-8.183257,0.0058,3.6,3.6,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Baten,alias,8645,Baten Kaitos,55Zet Cet,1.858,-10.335,1.857676,-10.335038,0.00478,3.73,3.74,K,K2III,no_threshold_difference,https://xing.fmi.uni-jena.de/mediawiki/index.php/Baten_Kaitos
+Mira,name,10826,Mira,68Omi Cet,2.322,-2.978,2.322442,-2.977643,0.00663,3.5,6.47,M,M5e-M9e,magnitude_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cet.delta,bayer,12387,,82Del Cet,2.658,0.329,2.658044,0.328511,0.00082,4.07,4.08,B,B2IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cet.nu,bayer,12093,,78Nu  Cet,2.598,5.593,2.597909,5.593246,0.00138,4.86,4.87,G,G8III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cet.lambda,bayer,13954,,91Lam Cet,2.996,8.907,2.99525,8.907365,0.01112,4.7,4.71,B,B6III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cet.mu,bayer,12828,,87Mu  Cet,2.749,10.114,2.749039,10.114146,0.00059,4.27,4.27,A,F1III-IV,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Cet.xi2,bayer,11484,,73Xi 2Cet,2.469,8.46,2.469317,8.460054,0.0047,4.3,4.3,A,B9III,spectrum_difference_check_component,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Mirfak,name,15863,Mirfak,33Alp Per,3.405,49.861,3.405378,49.86118,0.00366,1.79,1.79,F,F5Ib,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Algol,name,14576,Algol,26Bet Per,3.136,40.956,3.136148,40.955648,0.00171,2.12,2.09,B,B8V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Per.zeta,bayer,18246,,44Zet Per,3.902,31.884,3.9022,31.883635,0.00257,2.85,2.84,B,B1Ib,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Per.eps,bayer,18532,,45Eps Per,3.964,40.01,3.96423,40.010215,0.00265,2.89,2.9,B,B0.5V,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Per.gamma,bayer,14328,,23Gam Per,3.08,53.506,3.079942,53.50644,0.00068,2.93,2.91,G,G8III+...,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Per.delta,bayer,17358,,39Del Per,3.715,47.788,3.715416,47.787551,0.00422,3.01,3.01,B,B5III SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Per.rho,bayer,14354,,25Rho Per,3.086,38.84,3.08627,38.840274,0.00317,3.39,3.32,M,M3IIIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Per.eta,bayer,13268,Miram,15Eta Per,2.845,55.896,2.844945,55.895496,0.00068,3.76,3.77,K,K3Ib comp SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Per.nu,bayer,17529,,41Nu  Per,3.753,42.579,3.753232,42.578549,0.0026,3.77,3.77,F,F5IIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Per.kappa,bayer,14668,Misam,27Kap Per,3.158,44.857,3.158258,44.857544,0.0028,3.8,3.79,K,K0III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Per.omicron,bayer,17448,Atik,38Omi Per,3.738,32.288,3.738648,32.288248,0.00822,3.83,3.84,B,B1III,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Per.xi,bayer,18614,Menkib,46Xi  Per,3.983,35.791,3.98275,35.791033,0.00304,4.04,3.98,O,O7.5Iab:,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Schedar,name,3179,Schedar,18Alp Cas,0.675,56.537,0.675116,56.537331,0.00101,2.24,2.24,K,K0II-IIIvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Caph,name,746,Caph,11Bet Cas,0.153,59.15,0.152887,59.14978,0.0009,2.28,2.28,F,F2III-IV,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Navi,alias,4427,Cih,27Gam Cas,0.945,60.717,0.945143,60.71674,0.00108,2.47,2.15,B,B0IV:evar,magnitude_difference,https://sky-map.org/starview?locale=EN&object_id=291&object_name=HIP+4427&object_type=1
+Ruchbah,name,6686,Ruchbah,37Del Cas,1.43,60.235,1.430216,60.235283,0.00163,2.68,2.66,A,A5Vv SB,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Segin,name,8886,Segin,45Eps Cas,1.907,63.67,1.906584,63.670101,0.00277,3.38,3.35,B,B2pvar,no_threshold_difference,https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
