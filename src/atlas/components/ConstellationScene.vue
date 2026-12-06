@@ -69,11 +69,27 @@ function onPointerLeave() {
 }
 
 interface Frame { left: number; top: number; width: number; height: number }
+interface StaticStarStyle {
+  colour: string;
+  size: string;
+  duration: string;
+  delay: string;
+  scatterX: number;
+  scatterY: number;
+}
 const frames = computed<Frame[]>(() => groups.value.map(group => {
   const xs = group.stars.map(star => star.x * size.value.width), ys = group.stars.map(star => star.y * size.value.height);
   const left = Math.min(...xs) - 15, top = Math.min(...ys) - 15;
   return { left, top, width: Math.max(...xs) - left + 15, height: Math.max(...ys) - top + 15 };
 }));
+const staticStarStyles = computed<StaticStarStyle[][]>(() => groups.value.map((group, groupIndex) => group.stars.map((star, starIndex) => ({
+  colour: ["K", "M", "G"].includes(star.spectralClass) ? "#ffe0b0" : "#e0ecff",
+  size: `${((star.magnitude < 1.8 ? 5 : 3) * (1 + starDepth(star.name) * .22)).toFixed(1)}px`,
+  duration: `${(1.9 + ((groupIndex * 7 + starIndex * 3) % 16) / 10).toFixed(1)}s`,
+  delay: `${-((groupIndex * 11 + starIndex * 7) % 27) / 10}s`,
+  scatterX: (star.x - .5) * 380,
+  scatterY: (star.y - .4) * 310,
+}))));
 function frameStyle(index: number) {
   const frame = frames.value[index];
   return { left: `${frame.left}px`, top: `${frame.top}px`, width: `${frame.width}px`, height: `${frame.height}px` };
@@ -92,12 +108,10 @@ const projectedStars = computed(() => groups.value.map((group, index) => {
 function x(star: ChartStar, index: number) { return projectedStars.value[index].get(star.name)!.x - frames.value[index].left; }
 function y(star: ChartStar, index: number) { return projectedStars.value[index].get(star.name)!.y - frames.value[index].top; }
 function starStyle(star: ChartStar, group: number, index: number) {
-  const warm = ["K", "M", "G"].includes(star.spectralClass);
+  const cached = staticStarStyles.value[group][index];
   const scatter = preferStill.value ? 0 : Math.min(1, (props.scatterProgress ?? 0) * 1.4);
-  return { "--scatter-x": `${((star.x - .5) * 380 * scatter).toFixed(1)}px`, "--scatter-y": `${((star.y - .4) * 310 * scatter).toFixed(1)}px`, "--scatter-scale": (1 + scatter * .5).toFixed(2), left: `${x(star, group)}px`, top: `${y(star, group)}px`,
-    "--star-colour": warm ? "#ffe0b0" : "#e0ecff", "--star-size": `${((star.magnitude < 1.8 ? 5 : 3) * (1 + starDepth(star.name) * .22)).toFixed(1)}px`,
-    "--duration": `${(1.9 + ((group * 7 + index * 3) % 16) / 10).toFixed(1)}s`,
-    "--delay": `${-((group * 11 + index * 7) % 27) / 10}s` };
+  return { "--scatter-x": `${(cached.scatterX * scatter).toFixed(1)}px`, "--scatter-y": `${(cached.scatterY * scatter).toFixed(1)}px`, "--scatter-scale": (1 + scatter * .5).toFixed(2), left: `${x(star, group)}px`, top: `${y(star, group)}px`,
+    "--star-colour": cached.colour, "--star-size": cached.size, "--duration": cached.duration, "--delay": cached.delay };
 }
 function groupMotion(index: number) {
   return { "--drift-time": `${11 + index % 7}s`, "--drift-delay": `${-(index * 1.7 % 12)}s` };
@@ -242,6 +256,7 @@ onBeforeUnmount(() => { motionPreference?.removeEventListener("change", syncMoti
 .constellation--neighbor .constellation__lines line { stroke: rgba(219,225,245,.75); }
 .constellation__star { position: absolute; width: 24px; height: 24px; padding: 0; border: 0; background: transparent; transform: translate(calc(-50% + var(--scatter-x, 0px)),calc(-50% + var(--scatter-y, 0px))) scale(var(--scatter-scale, 1)); transition: transform 180ms cubic-bezier(.22,1,.36,1); pointer-events: auto; cursor: pointer; touch-action: pan-y; }
 .constellation__shine { position: absolute; width: var(--star-size); height: var(--star-size); left: 50%; top: 50%; border-radius: 50%; background: #fffdf6; color: var(--star-colour); box-shadow: 0 0 4px 2px currentColor, 0 0 13px 5px color-mix(in srgb,currentColor 40%,transparent); animation: star-pulse var(--duration) ease-in-out var(--delay) infinite; }
+.constellation-scene--observing .constellation:not(.constellation--visible):not(:focus-within) .constellation__shine { animation-play-state: paused; }
 .constellation--active .constellation__shine, .constellation--neighbor .constellation__shine { box-shadow: 0 0 6px 3px currentColor, 0 0 22px 7px color-mix(in srgb,currentColor 55%,transparent); }
 .constellation__shine::before, .constellation__shine::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); background: linear-gradient(90deg,transparent,currentColor,transparent); }
 .constellation__shine::before { width: 30px; height: 1px; }
