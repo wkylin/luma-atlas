@@ -25,6 +25,16 @@ export const FIGURES: readonly { name: string; englishName: string; stars: reado
   { name: "飞马座", englishName: "Pegasus", stars: ["Markab", "Scheat", "Alpheratz", "Algenib", "Homam", "Biham", "Enif"], edges: [[0,1],[1,2],[2,3],[3,0],[0,4],[4,5],[5,6]] },
   { name: "仙女座", englishName: "Andromeda", stars: ["Alpheratz", "And.delta", "Mirach", "Almach", "And.mu", "And.nu"], edges: [[0,1],[1,2],[2,3],[2,4],[4,5]] },
   { name: "英仙座", englishName: "Perseus", stars: ["Per.eta", "Per.gamma", "Mirfak", "Per.delta", "Per.nu", "Per.eps", "Per.xi", "Per.zeta", "Per.kappa", "Algol"], edges: [[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,7],[2,8],[8,9]] },
+  { name: "白羊座", englishName: "Aries", stars: ["Ari.41", "Hamal", "Sheratan", "Mesarthim"], edges: [[0,1],[1,2],[2,3]] },
+  { name: "天秤座", englishName: "Libra", stars: ["Zubenelgenubi", "Zubeneschamali", "Lib.gamma", "Lib.sigma", "Lib.upsilon", "Lib.tau"], edges: [[0,1],[1,2],[2,0],[0,3],[2,4],[4,5]] },
+  { name: "摩羯座", englishName: "Capricornus", stars: ["Algedi", "Dabih", "Cap.psi", "Cap.omega", "Cap.zeta", "DenebAlgedi", "Nashira", "Cap.theta"], edges: [[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,7],[7,1]] },
+  { name: "宝瓶座", englishName: "Aquarius", stars: ["Albali", "Sadalsuud", "Sadalmelik", "Sadachbia", "Aqr.zeta", "Aqr.eta", "Aqr.lambda", "Skat"], edges: [[0,1],[1,2],[2,3],[3,4],[4,5],[4,6],[6,7]] },
+  { name: "双鱼座", englishName: "Pisces", stars: ["Psc.gamma", "Psc.theta", "Psc.iota", "Psc.lambda", "Psc.kappa", "Psc.omega", "Psc.delta", "Psc.eps", "Psc.nu", "Alrescha", "Psc.omicron", "Psc.eta"], edges: [[0,1],[1,2],[2,3],[3,4],[4,0],[2,5],[5,6],[6,7],[7,8],[8,9],[9,10],[10,11]] },
+  { name: "蛇夫座", englishName: "Ophiuchus", stars: ["Rasalhague", "Oph.kappa", "YedPrior", "YedPosterior", "Oph.zeta", "Sabik", "Cebalrai", "Oph.theta", "Oph.nu"], edges: [[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,0],[5,7],[5,8]] },
+  { name: "武仙座", englishName: "Hercules", stars: ["Her.zeta", "Her.eta", "Her.pi", "Her.eps", "Kornephoros", "Sarin", "Rasalgethi", "Her.mu"], edges: [[0,1],[1,2],[2,3],[3,0],[0,4],[3,5],[5,6],[2,7]] },
+  { name: "鲸鱼座", englishName: "Cetus", stars: ["Menkar", "Kaffaljidhma", "Cet.delta", "Mira", "Baten", "Cet.tau", "Diphda", "Cet.iota", "Cet.eta", "Cet.theta", "Cet.lambda", "Cet.mu", "Cet.xi2", "Cet.nu"], edges: [[0,1],[1,2],[2,3],[3,4],[4,5],[5,6],[6,7],[7,8],[8,9],[9,4],[0,10],[10,11],[11,12],[12,13],[13,1]] },
+  { name: "长蛇座", englishName: "Hydra", stars: ["Hya.delta", "Hya.sigma", "Hya.eta", "Hya.zeta", "Hya.eps", "Hya.theta", "Hya.iota", "Alphard", "Hya.upsilon1", "Hya.lambda", "Hya.mu", "Hya.nu", "Hya.xi", "Hya.gamma", "Hya.pi"], edges: [[0,1],[1,2],[2,3],[3,4],[4,0],[3,5],[5,6],[6,7],[7,8],[8,9],[9,10],[10,11],[11,12],[12,13],[13,14]] },
+  { name: "南十字座", englishName: "Crux", stars: ["Acrux", "Gacrux", "Mimosa", "Imai"], edges: [[0,1],[2,3]] },
 ];
 
 const catalogue = new Map(SKY_STARS.map(star => [star[0], star]));

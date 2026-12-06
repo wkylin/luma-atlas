@@ -14,5 +14,5 @@ const paths = [
 </script>
 
 <template>
-<section id="explore" class="ref-section ref-shell trail-section"><StarDivider variant="explore" /><div class="ref-heading section-intro"><div><p class="ref-kicker">探索夜空</p><h2>一片星空，<br>许多种相遇</h2></div><SectionSky variant="explore" /><p>从轮廓、方向、亮星与银河出发，用自己的方式认识这二十组星座</p></div><div class="ref-features"><article v-for="(item, index) in paths" :key="item.title"><ExploreIcon :index="index" /><h3>{{ item.title }}</h3><p>{{ item.text }}</p><div class="ref-tags"><span v-for="tag in item.tags" :key="tag">{{ tag }}</span></div><button type="button" @click="emit('open', item.group)">开始探索 <span>↗</span></button></article></div></section>
+<section id="explore" class="ref-section ref-shell trail-section"><StarDivider variant="explore" /><div class="ref-heading section-intro"><div><p class="ref-kicker">探索夜空</p><h2>一片星空，<br>许多种相遇</h2></div><SectionSky variant="explore" /><p>从轮廓、方向、亮星与银河出发，用自己的方式认识这三十组星座</p></div><div class="ref-features"><article v-for="(item, index) in paths" :key="item.title"><ExploreIcon :index="index" /><h3>{{ item.title }}</h3><p>{{ item.text }}</p><div class="ref-tags"><span v-for="tag in item.tags" :key="tag">{{ tag }}</span></div><button type="button" @click="emit('open', item.group)">开始探索 <span>↗</span></button></article></div></section>
 </template>

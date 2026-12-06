@@ -12,7 +12,39 @@ const search = ref('');
 const category = ref('all');
 const skyGroups = createStarChart(1600, 1600, 900);
 const previewIndex = ref(0);
-const selectedStars = ref<Record<string, string>>(Object.fromEntries(constellationStories.map((story, index) => [story.english, ['Dubhe', 'Betelgeuse', 'Schedar', 'Deneb', 'Regulus', 'Pollux', 'Antares', 'Vega', 'Aldebaran', 'Capella', 'Sirius', 'Tarf', 'Spica', 'Arcturus', 'Alphecca', 'Altair', 'Nunki', 'Markab', 'Mirach', 'Algol'][index]])));
+const defaultStars: Record<string, string> = {
+  'Big Dipper · Ursa Major': 'Dubhe',
+  Orion: 'Betelgeuse',
+  Cassiopeia: 'Schedar',
+  Cygnus: 'Deneb',
+  Leo: 'Regulus',
+  Gemini: 'Pollux',
+  Scorpius: 'Antares',
+  Lyra: 'Vega',
+  Taurus: 'Aldebaran',
+  Auriga: 'Capella',
+  'Canis Major': 'Sirius',
+  Cancer: 'Tarf',
+  Virgo: 'Spica',
+  'Boötes': 'Arcturus',
+  'Corona Borealis': 'Alphecca',
+  Aquila: 'Altair',
+  Sagittarius: 'Nunki',
+  Pegasus: 'Markab',
+  Andromeda: 'Mirach',
+  Perseus: 'Algol',
+  Aries: 'Hamal',
+  Libra: 'Zubenelgenubi',
+  Capricornus: 'DenebAlgedi',
+  Aquarius: 'Sadalmelik',
+  Pisces: 'Alrescha',
+  Ophiuchus: 'Rasalhague',
+  Hercules: 'Kornephoros',
+  Cetus: 'Diphda',
+  Hydra: 'Alphard',
+  Crux: 'Acrux',
+};
+const selectedStars = ref<Record<string, string>>(Object.fromEntries(constellationStories.map(story => [story.english, defaultStars[story.english] ?? skyGroups.find(group => group.englishName === story.english)?.stars[0]?.name ?? ''])));
 const previewStory = computed(() => constellationStories[previewIndex.value]);
 const results = computed(() => {
   const query = search.value.trim().toLowerCase();
@@ -100,7 +132,7 @@ onBeforeUnmount(() => {
         <div class="directory__reading">
           <div class="directory__heading">
             <div>
-              <h2 id="directory-title">20 组星座，<br>一片星空</h2>
+              <h2 id="directory-title">{{ constellationStories.length }} 组星座，<br>一片星空</h2>
               <p>每一组星座都有自己的形状和故事。向下滚动，星图会跟随你的阅读；选择星点，认识其中的恒星</p>
             </div><label class="search"><span>⌕</span><input v-model="search" type="search" placeholder="搜索星座或亮星"
                 aria-label="搜索星座或亮星"></label>
@@ -109,7 +141,7 @@ onBeforeUnmount(() => {
               @click="chooseCategory('all')">全部</button><button v-for="story in constellationStories"
               :key="story.english" type="button" :aria-pressed="category === story.english"
               @click="chooseCategory(story.english)">{{ story.name }}</button></div>
-          <p class="directory__count">{{ results.length }} / 20 组星座 <span> · 滚动时星图会跟随</span></p>
+          <p class="directory__count">{{ results.length }} / {{ constellationStories.length }} 组星座 <span> · 滚动时星图会跟随</span></p>
           <div v-if="results.length" class="story-list">
             <ConstellationStoryItem v-for="story in results" :key="story.english"
               :story="story" :index="constellationStories.indexOf(story)" :selected-star="selectedStars[story.english]"

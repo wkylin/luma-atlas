@@ -10,6 +10,8 @@ const { precessJ2000, observedDirections, createObservedChart } = await server.s
 const { skyVector, siderealHours, galacticPlane } = await server.ssrLoadModule('/src/atlas/engine/skyMath.ts');
 const { starTraits } = await server.ssrLoadModule('/src/atlas/data/starTraits.ts');
 const { backgroundCamera, projectBackgroundStars } = await server.ssrLoadModule('/src/atlas/engine/observedBackground.ts');
+const { FIGURES, createStarChart } = await server.ssrLoadModule('/src/atlas/data/starChart.ts');
+const { constellationStories } = await server.ssrLoadModule('/src/atlas/data/constellationStories.ts');
 const j2000 = Date.UTC(2000, 0, 1, 12);
 const [ra, dec] = precessJ2000(10.14, 11.967, j2000);
 assert.ok(Math.abs(ra - 10.14) < 1e-12 && Math.abs(dec - 11.967) < 1e-12, 'J2000 precession must be identity');
@@ -21,7 +23,10 @@ const at = Date.UTC(2026, 11, 5, 12), sky = observedDirections(at);
 for (const v of sky.values()) assert.ok(Math.abs(Math.hypot(...v) - 1) < 1e-12, 'sky directions are unit vectors');
 assert.notDeepEqual(sky.get('Regulus'), observedDirections(at + 3600000).get('Regulus'), 'observation time affects horizon position');
 assert.notDeepEqual(sky.get('Regulus'), observedDirections(at, 0, 0).get('Regulus'), 'observation location affects horizon position');
-const names = ['Big Dipper · Ursa Major','Orion','Cassiopeia','Cygnus','Leo','Gemini','Scorpius','Lyra','Taurus','Auriga','Canis Major','Cancer','Virgo','Boötes','Corona Borealis','Aquila','Sagittarius','Pegasus','Andromeda','Perseus'];
+const names = ['Big Dipper · Ursa Major','Orion','Cassiopeia','Cygnus','Leo','Gemini','Scorpius','Lyra','Taurus','Auriga','Canis Major','Cancer','Virgo','Boötes','Corona Borealis','Aquila','Sagittarius','Pegasus','Andromeda','Perseus','Aries','Libra','Capricornus','Aquarius','Pisces','Ophiuchus','Hercules','Cetus','Hydra','Crux'];
+assert.equal(FIGURES.length, names.length, 'FIGURES contains all expected constellations');
+assert.deepEqual(constellationStories.map(story => story.english), names, 'constellationStories matches FIGURES');
+assert.equal(createStarChart(1600, 1600, 900).length, names.length, 'createStarChart lays out all 30 constellations');
 for (const name of names) {
  const groups = createObservedChart(name, sky);
  const focus = groups.find(group => group.englishName === name);
@@ -54,4 +59,4 @@ assert.ok(Math.abs(projected[0].x - 720) < 1e-8 && Math.abs(projected[0].y - 450
 const [galacticRa, galacticDec] = galacticPlane(0);
 assert.ok(Math.abs(galacticRa - 17.76) < .01 && Math.abs(galacticDec + 28.94) < .01, 'galactic centre has the expected J2000 direction');
 await server.close();
-console.log('Observed sky checks passed: shared projection, observation time and place, 20 groups, horizon and background catalogue.');
+console.log('Observed sky checks passed: shared projection, observation time and place, 30 groups, horizon and background catalogue.');
